@@ -1,4 +1,4 @@
 Project: Sleep and mood
 Question:  Does sleep duration affect mood?.
 Data: Daily sleep and mood ratings.
-Status: Draft.
+Status: Ready for analysis.
