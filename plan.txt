@@ -1,4 +1,4 @@
 Project: Sleep and mood
-Question: To be completed.
+Question:  Does sleep duration affect mood?.
 Data: To be completed.
 Status: Draft.

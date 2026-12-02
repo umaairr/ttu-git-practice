@@ -1,0 +1,2 @@
+Sleep: Hours slept last night.
+Mood: Rating from 0 to 10.
